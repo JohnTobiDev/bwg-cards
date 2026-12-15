@@ -1,0 +1,5 @@
+@font-face{font-family:Corm;font-weight:300;src:url(/root/fonts/fontsource-cormorant-garamond-5.3.1/package/files/cormorant-garamond-latin-300-normal.woff)}
+@font-face{font-family:Corm;font-style:italic;src:url(/root/fonts/fontsource-cormorant-garamond-5.3.1/package/files/cormorant-garamond-latin-400-italic.woff)}
+@font-face{font-family:EBG;src:url(/root/fonts/fontsource-eb-garamond-5.3.1/package/files/eb-garamond-latin-400-normal.woff)}
+@font-face{font-family:EBG;font-style:italic;src:url(/root/fonts/fontsource-eb-garamond-5.3.1/package/files/eb-garamond-latin-400-italic.woff)}
+body{margin:0;background:#f5f3f1;color:#4b3a4f}
